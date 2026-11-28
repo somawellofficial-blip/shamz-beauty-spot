@@ -272,6 +272,10 @@ img,svg{max-width:100%}a{color:inherit}p,h1,h2,h3,figure,ul{margin:0}ul{padding:
 .foot{margin-top:clamp(70px,9vw,110px);padding-top:32px;border-top:1px solid var(--nline);display:grid;gap:18px;justify-items:start;font-size:14px;color:var(--nink2)}
 .foot a{color:var(--nink);text-decoration:none}
 .foot .brand b{color:var(--nink)}
+/* bigger tap area for the small links; nothing looks different */
+.top .book,.nav a,.cta .tel,.foot a[href^="tel:"]{position:relative}
+.top .book::before,.nav a::before,.cta .tel::before{content:"";position:absolute;inset:-7px -8px}
+.foot a[href^="tel:"]::before{content:"";position:absolute;inset:-13px -8px}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:14px var(--gr) calc(12px + env(safe-area-inset-bottom,0px)) var(--gl);background:linear-gradient(to top,rgba(16,13,12,.97) 66%,rgba(16,13,12,0));transition:transform .25s ease}
 .bar .btn{width:100%}
 .bar.is-hidden{transform:translateY(115%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
