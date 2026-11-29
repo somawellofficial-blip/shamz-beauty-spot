@@ -361,6 +361,15 @@ img,svg{max-width:100%}a{color:inherit}p,h1,h2,h3,figure,ul{margin:0}ul{padding:
 <figure><img src="img/d-ring.2e438fd9.webp" width="520" height="520" alt="Close-up of long lashes and a hand wearing a ring" loading="lazy" decoding="async"></figure>
 <figure><img src="img/d-curls.77360ee3.webp" width="520" height="520" alt="Close-up of a curly sew-in" loading="lazy" decoding="async"></figure>
 </div></section>
+<script>
+/* The six close-ups above wait until the first screen has loaded (or the visitor starts scrolling), so they never slow down the hero photo. Without JavaScript they load as usual. */
+(function(){
+var t=document.querySelectorAll('.det img[loading="lazy"]'),T='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7',done=false,i;
+for(i=0;i<t.length;i++){t[i].setAttribute('data-src',t[i].getAttribute('src'));t[i].setAttribute('src',T);}
+function go(){if(done)return;done=true;for(var k=0;k<t.length;k++){t[k].setAttribute('src',t[k].getAttribute('data-src'));t[k].removeAttribute('data-src');}}
+window.addEventListener('load',go);window.addEventListener('scroll',go,{once:true,passive:true});setTimeout(go,6000);
+})();
+</script>
 
 <section class="svc" id="services" aria-labelledby="h-svc"><div class="wrap">
 <p class="eyebrow">Mobile Services</p>
