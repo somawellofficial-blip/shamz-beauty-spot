@@ -355,19 +355,19 @@ img,svg{max-width:100%}a{color:inherit}p,h1,h2,h3,figure,ul{margin:0}ul{padding:
 </div></section>
 
 <section class="night det" aria-label="Close-up details of our work"><div class="det-grid">
-<figure><img src="img/d-pattern.65e3f8ac.webp" width="520" height="520" alt="Close-up of a wave-pattern cornrow style" loading="lazy" decoding="async"></figure>
-<figure><img src="img/d-hairpin.a699fc8d.webp" width="520" height="520" alt="Close-up of a sleek updo with pearl flower hairpins" loading="lazy" decoding="async"></figure>
-<figure><img src="img/d-beads.50af033f.webp" width="520" height="520" alt="Close-up of knotless braids finished with wooden, cream and clear beads" loading="lazy" decoding="async"></figure>
-<figure><img src="img/d-eyes.07814096.webp" width="520" height="520" alt="Close-up of bronze eyeshadow with a berry lip" loading="lazy" decoding="async"></figure>
-<figure><img src="img/d-ring.2e438fd9.webp" width="520" height="520" alt="Close-up of long lashes and a hand wearing a ring" loading="lazy" decoding="async"></figure>
-<figure><img src="img/d-curls.77360ee3.webp" width="520" height="520" alt="Close-up of a curly sew-in" loading="lazy" decoding="async"></figure>
+<figure><img src="img/d-pattern.65e3f8ac.webp" srcset="img/d-pattern-400.b680f7aa.webp 400w, img/d-pattern.65e3f8ac.webp 520w" sizes="(min-width:880px) 17vw, (min-width:600px) 34vw, 50vw" width="520" height="520" alt="Close-up of a wave-pattern cornrow style" loading="lazy" decoding="async"></figure>
+<figure><img src="img/d-hairpin.a699fc8d.webp" srcset="img/d-hairpin-400.35515f95.webp 400w, img/d-hairpin.a699fc8d.webp 520w" sizes="(min-width:880px) 17vw, (min-width:600px) 34vw, 50vw" width="520" height="520" alt="Close-up of a sleek updo with pearl flower hairpins" loading="lazy" decoding="async"></figure>
+<figure><img src="img/d-beads.50af033f.webp" srcset="img/d-beads-400.aa89bce1.webp 400w, img/d-beads.50af033f.webp 520w" sizes="(min-width:880px) 17vw, (min-width:600px) 34vw, 50vw" width="520" height="520" alt="Close-up of knotless braids finished with wooden, cream and clear beads" loading="lazy" decoding="async"></figure>
+<figure><img src="img/d-eyes.07814096.webp" srcset="img/d-eyes-400.eea38def.webp 400w, img/d-eyes.07814096.webp 520w" sizes="(min-width:880px) 17vw, (min-width:600px) 34vw, 50vw" width="520" height="520" alt="Close-up of bronze eyeshadow with a berry lip" loading="lazy" decoding="async"></figure>
+<figure><img src="img/d-ring.2e438fd9.webp" srcset="img/d-ring-400.5187f1f5.webp 400w, img/d-ring.2e438fd9.webp 520w" sizes="(min-width:880px) 17vw, (min-width:600px) 34vw, 50vw" width="520" height="520" alt="Close-up of long lashes and a hand wearing a ring" loading="lazy" decoding="async"></figure>
+<figure><img src="img/d-curls.77360ee3.webp" srcset="img/d-curls-400.2f146ece.webp 400w, img/d-curls.77360ee3.webp 520w" sizes="(min-width:880px) 17vw, (min-width:600px) 34vw, 50vw" width="520" height="520" alt="Close-up of a curly sew-in" loading="lazy" decoding="async"></figure>
 </div></section>
 <script>
 /* The six close-ups above wait until the first screen has loaded (or the visitor starts scrolling), so they never slow down the hero photo. Without JavaScript they load as usual. */
 (function(){
-var t=document.querySelectorAll('.det img[loading="lazy"]'),T='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7',done=false,i;
-for(i=0;i<t.length;i++){t[i].setAttribute('data-src',t[i].getAttribute('src'));t[i].setAttribute('src',T);}
-function go(){if(done)return;done=true;for(var k=0;k<t.length;k++){t[k].setAttribute('src',t[k].getAttribute('data-src'));t[k].removeAttribute('data-src');}}
+var t=document.querySelectorAll('.det img[loading="lazy"]'),T='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7',done=false,i,s;
+for(i=0;i<t.length;i++){s=t[i].getAttribute('srcset');if(s){t[i].setAttribute('data-srcset',s);t[i].removeAttribute('srcset');}t[i].setAttribute('data-src',t[i].getAttribute('src'));t[i].setAttribute('src',T);}
+function go(){if(done)return;done=true;for(var k=0;k<t.length;k++){s=t[k].getAttribute('data-srcset');if(s){t[k].setAttribute('srcset',s);t[k].removeAttribute('data-srcset');}t[k].setAttribute('src',t[k].getAttribute('data-src'));t[k].removeAttribute('data-src');}}
 window.addEventListener('load',go);window.addEventListener('scroll',go,{once:true,passive:true});setTimeout(go,6000);
 })();
 </script>
