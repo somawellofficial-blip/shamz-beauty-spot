@@ -278,10 +278,15 @@ img,svg{max-width:100%}a{color:inherit}p,h1,h2,h3,figure,ul{margin:0}ul{padding:
 .foot{padding-top:32px;border-top:1px solid var(--nline);display:grid;gap:18px;justify-items:start;font-size:14px;color:var(--nink2)}
 .foot a{color:var(--nink);text-decoration:none}
 .foot .brand b{color:var(--nink)}
+/* the phone number and "Save contact" share one row */
+.foot-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px}
+.foot .save{font:500 11.5px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;padding:5px 0;border-bottom:1px solid var(--ngold)}
+@media (hover:hover){.foot .save:hover{border-bottom-color:var(--nink)}}
 /* bigger tap area for the small links; nothing looks different */
-.top .book,.nav a,.cta .tel,.foot a[href^="tel:"]{position:relative}
+.top .book,.nav a,.cta .tel,.foot a[href^="tel:"],.foot .save{position:relative}
 .top .book::before,.nav a::before,.cta .tel::before{content:"";position:absolute;inset:-7px -8px}
 .foot a[href^="tel:"]::before{content:"";position:absolute;inset:-13px -8px}
+.foot .save::before{content:"";position:absolute;inset:-12px -8px}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:14px var(--gr) calc(12px + env(safe-area-inset-bottom,0px)) var(--gl);background:linear-gradient(to top,rgba(16,13,12,.97) 66%,rgba(16,13,12,0));transition:transform .25s ease}
 .bar .btn{width:100%}
 .bar.is-hidden{transform:translateY(115%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
@@ -320,7 +325,7 @@ img,svg{max-width:100%}a{color:inherit}p,h1,h2,h3,figure,ul{margin:0}ul{padding:
 .qr img{display:block;width:100%;height:auto}
 .qr p{margin-top:24px;text-align:center;font:500 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--ngold)}
 .foot{grid-template-columns:auto 1fr auto;align-items:center;gap:30px;justify-items:stretch}
-.foot>p{text-align:center}.foot>a{text-align:right}
+.foot>p{text-align:center;text-wrap:balance}.foot-act{justify-content:flex-end}
 .bar{display:none}.foot-s{padding-bottom:56px}
 }
 @media (max-width:379px){.brand b{letter-spacing:.2em;font-size:11px}.btn{padding:0 22px;letter-spacing:.2em}}
@@ -480,7 +485,7 @@ window.addEventListener('load',go);window.addEventListener('scroll',go,{once:tru
 <footer class="night foot-s"><div class="wrap"><div class="foot">
 <a class="brand" href="#top"><span class="logo"><img src="img/logo.3c8a5af1.webp" width="160" height="160" alt=""></span><b>SHAMZ Beauty Spot</b></a>
 <p>Excellence in Beauty &middot; Kampala &amp; Surrounding Areas</p>
-<a href="tel:+256759149922">0759 149 922</a>
+<div class="foot-act"><a href="tel:+256759149922">0759 149 922</a><a class="save" href="shamz-beauty-spot.vcf" type="text/vcard">Save contact</a></div>
 </div></div></footer>
 <script>
 (function(){
